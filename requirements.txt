@@ -1,0 +1,15 @@
+# LLM API
+openai>=1.0.0
+
+# RAG Pipeline
+chromadb
+sentence-transformers
+langchain
+langchain-community
+
+# Interface
+streamlit
+
+# Utilitaires
+python-dotenv
+pydantic
